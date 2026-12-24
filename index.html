@@ -114,6 +114,7 @@ footer address{font-size:15px;margin:0 0 16px;color:#d2ddf8}footer address b{col
  nav.open{display:flex}nav a{padding:14px 0;font-size:18px;border-bottom:1px solid var(--line)}
  .chain{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:44px}.mk{grid-template-columns:repeat(3,minmax(0,1fr))}.mk li:nth-child(4){border-left:0;padding-left:0}.mk li:nth-child(n+4){border-top:1px solid var(--line)}
  footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:761px) and (max-width:1280px){.hero .w>*{max-width:43vw}.hero p{font-size:clamp(16px,1.5vw,19px)}}
 @media(max-width:760px){
  body{font-size:16px}header .w{height:66px;gap:10px}.logo svg{height:33px}
  .head,.top,.split,.g2{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:minmax(0,1fr);gap:28px}
@@ -372,7 +373,7 @@ const lang=(k,save)=>{root.lang=k;for(const[x,b]of B)$(b).setAttribute('aria-pre
 for(const[x,b]of B)$(b).onclick=()=>lang(x,1);
 $('form').addEventListener('input',brief);$('form').addEventListener('change',brief);
 // Enquiries go to Web3Forms, which emails them to the address the key was created for. The key is meant to be public.
-const KEY='';
+const KEY='fada9dde-234d-4468-b91c-add7938486fd';
 $('form').noValidate=true;
 $('form').addEventListener('submit',async e=>{e.preventDefault();const t=L[root.lang],m=$('msg'),b=$('send'),need=[...$('need').querySelectorAll('input:checked')].map(i=>i.value.split('|')[0]).join(', ');
   if(b.disabled)return;
